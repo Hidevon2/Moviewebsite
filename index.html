@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CineVault - Discover and explore the best movies across all genres. Browse featured films, ratings, and release dates.">
+  <title>CineVault - Your Ultimate Movie Destination</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#" class="logo" aria-label="CineVault Home">
+        <span class="logo-icon">&#127916;</span> CineVault
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+      </label>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#movies">Movies</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-badge">Now Streaming</span>
+      <h1 class="hero-title">Experience Cinema<br><span class="highlight">Like Never Before</span></h1>
+      <p class="hero-subtitle">Discover thousands of movies, from timeless classics to the latest blockbusters. Your next favorite film is just a click away.</p>
+      <div class="hero-actions">
+        <a href="#movies" class="btn btn-primary">Explore Movies</a>
+        <a href="#featured" class="btn btn-secondary">Watch Featured</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">10K+</span>
+          <span class="stat-label">Movies</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Reviews</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Genres</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Featured Section -->
+  <section id="featured" class="featured-section" aria-labelledby="featured-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Editor's Pick</span>
+        <h2 id="featured-heading" class="section-title">Featured Movies</h2>
+        <p class="section-desc">Handpicked selections from our editorial team</p>
+      </div>
+      <div class="featured-grid">
+        <article class="featured-card featured-main">
+          <div class="featured-image">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800&h=600&fit=crop" alt="Dune: Part Two - A sweeping desert landscape with massive sandworms and futuristic architecture">
+            <div class="featured-overlay">
+              <span class="rating-badge">&#9733; 9.1</span>
+            </div>
+          </div>
+          <div class="featured-info">
+            <div class="featured-meta">
+              <span class="genre-tag">Sci-Fi</span>
+              <span class="genre-tag">Adventure</span>
+              <span class="year">2024</span>
+            </div>
+            <h3 class="featured-title">Dune: Part Two</h3>
+            <p class="featured-desc">Paul Atreides unites with the Fremen while on a warpath of revenge against the conspirators who destroyed his family.</p>
+            <a href="#" class="btn btn-outline">View Details</a>
+          </div>
+        </article>
+
+        <article class="featured-card featured-side">
+          <div class="featured-image">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&h=400&fit=crop" alt="Oppenheimer - A dramatic portrait of J. Robert Oppenheimer against an atomic explosion backdrop">
+            <div class="featured-overlay">
+              <span class="rating-badge">&#9733; 8.9</span>
+            </div>
+          </div>
+          <div class="featured-info">
+            <div class="featured-meta">
+              <span class="genre-tag">Drama</span>
+              <span class="year">2023</span>
+            </div>
+            <h3 class="featured-title">Oppenheimer</h3>
+            <p class="featured-desc">The story of American physicist J. Robert Oppenheimer and his role in the development of the atomic bomb.</p>
+          </div>
+        </article>
+
+        <article class="featured-card featured-side">
+          <div class="featured-image">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=600&h=400&fit=crop" alt="Spider-Man Across the Spider-Verse - Animated Spider-Man swinging through a multiverse dimension">
+            <div class="featured-overlay">
+              <span class="rating-badge">&#9733; 8.7</span>
+            </div>
+          </div>
+          <div class="featured-info">
+            <div class="featured-meta">
+              <span class="genre-tag">Animation</span>
+              <span class="genre-tag">Action</span>
+              <span class="year">2023</span>
+            </div>
+            <h3 class="featured-title">Spider-Verse: Across the Spider-Verse</h3>
+            <p class="featured-desc">Miles Morales catapults across the Multiverse, where he encounters a team of Spider-People.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Movies Catalog -->
+  <section id="movies" class="movies-section" aria-labelledby="movies-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Browse Collection</span>
+        <h2 id="movies-heading" class="section-title">Popular Movies</h2>
+        <p class="section-desc">Explore our curated collection of films across every genre</p>
+      </div>
+
+      <div class="movies-grid">
+
+        <!-- Movie Card 1 -->
+        <article class="movie-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=400&h=600&fit=crop" alt="The Shawshank Redemption - Two men talking in a prison yard with dramatic lighting">
+            <div class="card-overlay">
+              <span class="play-btn" aria-label="Play trailer for The Shawshank Redemption">&#9654;</span>
+            </div>
+            <div class="card-badges">
+              <span class="badge badge-hd">HD</span>
+              <span class="badge badge-rating">&#9733; 9.3</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="genre-pill">Drama</span>
+              <span class="release-year">1994</span>
+            </div>
+            <h3 class="card-title">The Shawshank Redemption</h3>
+            <p class="card-desc">Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.</p>
+            <div class="card-footer">
+              <div class="stars" aria-label="Rating: 9.3 out of 10">
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+              </div>
+              <span class="duration">2h 22min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Movie Card 2 -->
+        <article class="movie-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?w=400&h=600&fit=crop" alt="Inception - A dream-bending cityscape with M.C. Escher-inspired architecture folding over itself">
+            <div class="card-overlay">
+              <span class="play-btn" aria-label="Play trailer for Inception">&#9654;</span>
+            </div>
+            <div class="card-badges">
+              <span class="badge badge-hd">HD</span>
+              <span class="badge badge-rating">&#9733; 8.8</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="genre-pill">Sci-Fi</span>
+              <span class="release-year">2010</span>
+            </div>
+            <h3 class="card-title">Inception</h3>
+            <p class="card-desc">A thief who steals corporate secrets through dream-sharing technology is given the task of planting an idea into the mind of a C.E.O.</p>
+            <div class="card-footer">
+              <div class="stars" aria-label="Rating: 8.8 out of 10">
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star">&#9733;</span>
+              </div>
+              <span class="duration">2h 28min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Movie Card 3 -->
+        <article class="movie-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=400&h=600&fit=crop" alt="The Dark Knight - Batman standing on a rooftop overlooking Gotham City at night">
+            <div class="card-overlay">
+              <span class="play-btn" aria-label="Play trailer for The Dark Knight">&#9654;</span>
+            </div>
+            <div class="card-badges">
+              <span class="badge badge-hd">HD</span>
+              <span class="badge badge-rating">&#9733; 9.0</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="genre-pill">Action</span>
+              <span class="release-year">2008</span>
+            </div>
+            <h3 class="card-title">The Dark Knight</h3>
+            <p class="card-desc">When the menace known as the Joker wreaks havoc on Gotham, Batman must accept one of the greatest psychological tests of his ability to fight injustice.</p>
+            <div class="card-footer">
+              <div class="stars" aria-label="Rating: 9.0 out of 10">
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+              </div>
+              <span class="duration">2h 32min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Movie Card 4 -->
+        <article class="movie-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1518676590747-1e3dcf5a4e76?w=400&h=600&fit=crop" alt="Interstellar - An astronaut floating in the vastness of space near a distant planet">
+            <div class="card-overlay">
+              <span class="play-btn" aria-label="Play trailer for Interstellar">&#9654;</span>
+            </div>
+            <div class="card-badges">
+              <span class="badge badge-hd">HD</span>
+              <span class="badge badge-rating">&#9733; 8.6</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="genre-pill">Sci-Fi</span>
+              <span class="release-year">2014</span>
+            </div>
+            <h3 class="card-title">Interstellar</h3>
+            <p class="card-desc">A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.</p>
+            <div class="card-footer">
+              <div class="stars" aria-label="Rating: 8.6 out of 10">
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star">&#9733;</span>
+              </div>
+              <span class="duration">2h 49min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Movie Card 5 -->
+        <article class="movie-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400&h=600&fit=crop" alt="Pulp Fiction - A retro-styled diner scene with pop culture aesthetic">
+            <div class="card-overlay">
+              <span class="play-btn" aria-label="Play trailer for Pulp Fiction">&#9654;</span>
+            </div>
+            <div class="card-badges">
+              <span class="badge badge-hd">HD</span>
+              <span class="badge badge-rating">&#9733; 8.9</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="genre-pill">Crime</span>
+              <span class="release-year">1994</span>
+            </div>
+            <h3 class="card-title">Pulp Fiction</h3>
+            <p class="card-desc">The lives of two mob hitmen, a boxer, and a pair of diner bandits intertwine in four tales of violence and redemption.</p>
+            <div class="card-footer">
+              <div class="stars" aria-label="Rating: 8.9 out of 10">
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+              </div>
+              <span class="duration">2h 34min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Movie Card 6 -->
+        <article class="movie-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1506466010722-395aa2bef877?w=400&h=600&fit=crop" alt="Parasite - A split-level house symbolizing class divide in modern society">
+            <div class="card-overlay">
+              <span class="play-btn" aria-label="Play trailer for Parasite">&#9654;</span>
+            </div>
+            <div class="card-badges">
+              <span class="badge badge-hd">HD</span>
+              <span class="badge badge-rating">&#9733; 8.5</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="genre-pill">Thriller</span>
+              <span class="release-year">2019</span>
+            </div>
+            <h3 class="card-title">Parasite</h3>
+            <p class="card-desc">Greed and class discrimination threaten the relationship between a wealthy family and the Kim clan who work as their servants.</p>
+            <div class="card-footer">
+              <div class="stars" aria-label="Rating: 8.5 out of 10">
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star">&#9733;</span>
+              </div>
+              <span class="duration">2h 12min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Movie Card 7 -->
+        <article class="movie-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?w=400&h=600&fit=crop" alt="The Godfather - A dimly lit room with a figure in a classic suit">
+            <div class="card-overlay">
+              <span class="play-btn" aria-label="Play trailer for The Godfather">&#9654;</span>
+            </div>
+            <div class="card-badges">
+              <span class="badge badge-hd">HD</span>
+              <span class="badge badge-rating">&#9733; 9.2</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="genre-pill">Crime</span>
+              <span class="release-year">1972</span>
+            </div>
+            <h3 class="card-title">The Godfather</h3>
+            <p class="card-desc">The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant youngest son.</p>
+            <div class="card-footer">
+              <div class="stars" aria-label="Rating: 9.2 out of 10">
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+              </div>
+              <span class="duration">2h 55min</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Movie Card 8 -->
+        <article class="movie-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=400&h=600&fit=crop" alt="Forrest Gump - A peaceful scene of a man sitting on a bench waiting at a bus stop">
+            <div class="card-overlay">
+              <span class="play-btn" aria-label="Play trailer for Forrest Gump">&#9654;</span>
+            </div>
+            <div class="card-badges">
+              <span class="badge badge-hd">HD</span>
+              <span class="badge badge-rating">&#9733; 8.8</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="genre-pill">Drama</span>
+              <span class="release-year">1994</span>
+            </div>
+            <h3 class="card-title">Forrest Gump</h3>
+            <p class="card-desc">The presidencies of Kennedy and Johnson, the Vietnam War, and other historical events unfold from the perspective of an Alabama man with low IQ.</p>
+            <div class="card-footer">
+              <div class="stars" aria-label="Rating: 8.8 out of 10">
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star filled">&#9733;</span>
+                <span class="star">&#9733;</span>
+              </div>
+              <span class="duration">2h 22min</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="section-tag">Who We Are</span>
+          <h2 id="about-heading" class="section-title">About CineVault</h2>
+          <p class="about-text">CineVault is your premier destination for discovering and exploring the world of cinema. We believe that every great movie tells a story worth sharing, and our mission is to connect film lovers with their next unforgettable experience.</p>
+          <p class="about-text">Founded by a team of passionate cinephiles, we curate the finest selection of movies spanning decades, genres, and cultures. From golden-age Hollywood to cutting-edge international cinema, CineVault celebrates the art of filmmaking in all its forms.</p>
+          <div class="about-features">
+            <div class="feature">
+              <span class="feature-icon">&#127910;</span>
+              <div>
+                <h4>Curated Collections</h4>
+                <p>Hand-picked films organized by mood, theme, and genre</p>
+              </div>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">&#11088;</span>
+              <div>
+                <h4>Expert Reviews</h4>
+                <p>In-depth reviews from professional film critics</p>
+              </div>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">&#127916;</span>
+              <div>
+                <h4>HD Streaming</h4>
+                <p>Watch in stunning high definition quality</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-image-grid">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400&h=300&fit=crop" alt="Film reel and movie clapperboard representing cinema production">
+            <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=400&h=300&fit=crop" alt="Classic movie theater with red velvet seats and ornate architecture">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400&h=300&fit=crop" alt="Vintage cinema projector casting light in a dark theater">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=400&h=300&fit=crop" alt="Modern cinema screen displaying colorful movie scene">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo" aria-label="CineVault Home">
+            <span class="logo-icon">&#127916;</span> CineVault
+          </a>
+          <p class="footer-desc">Your premier destination for discovering and exploring the world of cinema. Thousands of films at your fingertips.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Follow us on Twitter">&#120143;</a>
+            <a href="#" class="social-link" aria-label="Follow us on Instagram">&#9737;</a>
+            <a href="#" class="social-link" aria-label="Follow us on Facebook">&#402;</a>
+            <a href="#" class="social-link" aria-label="Subscribe to our YouTube channel">&#9654;</a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Quick links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#movies">Movies</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Genre links">
+          <h4>Genres</h4>
+          <ul>
+            <li><a href="#">Action</a></li>
+            <li><a href="#">Comedy</a></li>
+            <li><a href="#">Drama</a></li>
+            <li><a href="#">Sci-Fi</a></li>
+            <li><a href="#">Horror</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Get the latest movie news and recommendations delivered to your inbox.</p>
+          <form class="newsletter-form" action="#" method="post" aria-label="Newsletter signup">
+            <label for="email-input" class="sr-only">Email address</label>
+            <input type="email" id="email-input" name="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 CineVault. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
